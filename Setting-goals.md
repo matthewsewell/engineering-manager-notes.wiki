@@ -2,4 +2,4 @@ As professionals, we are always setting goals for ourselves, whether we write th
 
 SMART Goals (Specific, Measurable, Achievable, Relevant and Time-bound) have gained in popularity over the last few decades for obvious reasons. Setting poor or inappropriate goals can actually hurt you more than help you and this format really helps you solidify well-formed goals. this is especially true when you start drilling down into what it really means for a goal to be measurable or what makes it relevant, for example.
 
-The problem with setting sMART goals for software engineers is that it's actually pretty hard.
+The problem with setting SMART goals for software engineers is that it's actually pretty hard.
