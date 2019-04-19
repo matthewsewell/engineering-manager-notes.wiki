@@ -1,0 +1,3 @@
+- Receive [specific relevant professional certification] by [reasonable specific date].
+- Complete [some reasonable number] tickets that solve a [area of the project you need more proficiency in] problem by [some reasonable date].
+- Answer [some reasonable number] questions on StackOverflow having to do with [some language or standard you would like to understand better] by [some reasonable data].
